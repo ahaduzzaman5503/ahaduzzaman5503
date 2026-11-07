@@ -42,14 +42,6 @@ I'm continuously building and improving real-world web applications. Check out m
 *   Application performance and optimization
 *   Testing and maintainable code
 *   Professional development workflows
-    
-
-📊 GitHub Statistics
---------------------
-
-![Ahaduzzaman's GitHub statistics](https://github-readme-stats.vercel.app/api?username=ahaduzzaman5503&show_icons=true&theme=default&hide_border=true) ![Most used programming languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahaduzzaman5503&layout=compact&theme=default&hide_border=true)
-
-![GitHub contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=ahaduzzaman5503&theme=default&hide_border=true)
 
 🤝 Connect With Me
 ------------------
